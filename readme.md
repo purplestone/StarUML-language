@@ -2,9 +2,17 @@
 
 ## 介绍
 
-对官方版 StarUML 程序 by [staruml.io](https://staruml.io/) ，进行了部分汉化。
+对官方版 StarUML 程序（6及以下版本） by [staruml.io](https://staruml.io/) ，进行了汉化。
 
-可自行在本地修改翻译文本，该项目所有数据与执行脚本均为明文开源，汉化脚本没有对程序做其他修改，仅做了部分文本的翻译。
+可自行在本地修改翻译文本，为防范挂马挂毒的行为风险，可使用 ./resources 里的脚本汉化，该项目所有数据与执行脚本均为明文开源的js脚本供大家使用学习。汉化脚本没有对程序做其他修改，仅做了部分文本的翻译（注册码请自行处理）。
+
+		2026-12-27 案： StarUML V6 是最后一个老架构的版本，该汉化版项目库也就暂时终结至 6.3.4，为了方便大家使用，发布区上传了 StarUML 6.3.4 全部相关文件
+
+- StarUML 6.3.4 原版程序（下载自：https://files.staruml.io/releases-v6/StarUML%20Setup%206.3.4.exe  ）
+- 直接汉化好了的asar包（替换安装目录下的 ~/starUML/resources/app.asar 文件即可）： 
+	+ app.asar.6.3.4.zh 中文
+	+ app.asar.6.3.4.zh-en 中英双语
+- 汉化脚本包
 
 ![截图](./shot1.png)
 ![截图](./shot2.png)
@@ -29,7 +37,7 @@ node -v
 
 ### 2. 下载该汉化脚本的zip包
 
-将包中的3个文件解压到 starUML 的安装目录中的 ```resources``` 目录中，要与目录中的 ```app.asar``` 文件平级。
+将包中的文件解压到 starUML 的安装目录中的 ```resources``` 目录中，3个文件要与目录中的 ```app.asar``` 文件平级。
 
 	包含3个主要文件：
 
@@ -53,7 +61,7 @@ node -v
 
 ## 其他
 
-目前汉化包 最新测试的版本范围 Node.js v18+ & StarUML 6.0.1 ~ 6.3.2
+目前汉化包 最新测试的版本范围 Node.js v18+ & StarUML 6.0.1 ~ 6.3.4
 
 [手把手 详细安装教程](resources/汉化文档/详细使用方法/readme.md) 
 

@@ -12697,5 +12697,30 @@
     "text.lang": "启动时检查更新",
     "description": "Check updates on application start.",
     "description.lang": "在程序启动时检查更新。"
+  },
+  "format.show-diagram-name": {
+    "text": "Show Diagram Name",
+    "text.lang": "显示图名称",
+    "list": [
+      {
+        "path": "uml|menus|menu|format",
+        "type": "uml",
+        "labelType": "label"
+      },
+      {
+        "path": "uml|menus|context-menu|diagram-canvas|format",
+        "type": "uml",
+        "labelType": "label"
+      }
+    ]
+  },
+  "diagramEditor.gridColor": {
+    "path": "default|preferences|schema",
+    "type": "default",
+    "labelType": "text",
+    "text": "Grid Color",
+    "text.lang": "网格颜色",
+    "description": "Grid color of diagram editor.",
+    "description.lang": "图编辑器网格颜色"
   }
 }
